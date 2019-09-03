@@ -9,9 +9,9 @@ Command descriptions are organized around tasks you are likely to perform.  You 
 ### Initialization, Saving and Reloading
 
 
-**init**
+**init _num-voices_**
 
-Initializes a music program to have four measures of 4 voices and a maximum of 16 rhythm tracks.
+Initializes a music program to have four measures of  `num-voices` voices and a maximum of 16 rhythm tracks.
 
 
 **reinit**
