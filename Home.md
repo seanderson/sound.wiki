@@ -86,7 +86,7 @@ Set the drum to use `directory/wave-file` as the sound for this drum's voice.
 
 Delete a voices notes from begin to end measures, inclusive.
 
-**copy-voice _source-voice_ _destination-voice_ _source_measure_ _destination_measure_ _number-of-measures_ _semitone-change_**
+**copy-voice _source-voice_ _source_measure_ _destination-voice_  _destination_measure_ _number-of-measures_ _semitone-change_**
 
 Copy notes from one voice to another.  Copies `number-of-measures` starting from `source-measure` to `destination-measure`.  Offsets copies notes by `semitone-change`, which can be positive, negative, or zero.  Notes that exceed a voice's range are simply omitted.
 
