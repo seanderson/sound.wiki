@@ -37,14 +37,7 @@ Configures the rhythm for one trace.  The _voiceID_ must be an integer from 0-15
 
 **set-drum _drum-voice_ _drum-name_**
 
-Set the specified drum to the drum-name, a string.  Possible values of `drum-name` are specified in the [NetLogo sound extension documentation](https://github.com/seanderson/sound/blob/master/README.md##Drum Names)
-## Drum Names
-
-```
-35. Acoustic Bass Drum             59. Ride Cymbal 2
-36. Bass Drum 1                    60. Hi Bongo
-37. Side Stick                     61. Low Bongo
-38. Acoustic Snare                 62. Mute Hi Conga
+Set the specified drum to the drum-name, a string.  Possible values of `drum-name` are specified in the [NetLogo sound extension documentation](https://github.com/seanderson/sound/blob/master/README.md#drum-names)
 
 **delete-drum _drum-voice_ _begin-measure_ _end-measure_**
 
