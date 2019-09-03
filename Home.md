@@ -35,11 +35,14 @@ Turns on the ability to select notes for deletion.  Nodes are selected using cli
 Configures the rhythm for one trace.  The _voiceID_ must be an integer from 0-15.  The _rhythm-string_ is a string of 16 characters that determines the sound at each of 16 possible subdivisions of a measure.  The dash symbol represents no sound.  The numbers, from 0-9, yield a sound at different intensity.  For example, 
 `sound:rhythm "9-------4-------"` would yield a loud sound on the first beat and a sound about half as loud on the third beat.  You must specify a string of exactly 16 characters.
 
-**set-drum**
+**set-drum _drum-voice_ _drum-name_**
 
-**delete-drum**
+Set the specified drum to the drum-name, a string.  Possible values of `drum-name` are specified in the NetLogo sound extension documentation.
 
 
+**delete-drum _drum-voice_ _begin-measure_ _end-measure_**
+
+Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusive.
 
 
 ### Playing and looping
