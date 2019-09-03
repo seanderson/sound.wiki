@@ -66,23 +66,45 @@ Possible _scale-name_ valued:
 Use this to change the 
 **set-voice-waveform**
 
-**set-voice-instrument**
+**set-voice-instrument _voice-id_ _instrument_**
 
-**set-voice-duration**
+Set the voice to use a specific Midi instrument. Values of `instrument` are strings as specified in the [NetLogo sound documentation.](https://github.com/seanderson/sound/blob/master/README.md#instrument-names)
 
-**set-voice-loudness**
+**set-voice-duration _voice-id_ _duration_**
 
-**set-drum-waveform**
+Set the duration of a voice in units of the smallest note type, a sixteenth note.
 
-**delete-voice**
+**set-voice-loudness _voice-id_ _loudness_**
 
-**copy-voice**
+Set loudness of voice.  The `loudness` can be any value 0 to 127 inclusive.
 
-**add-measures**
+**set-drum-waveform _voice-id_ _directory_ _wave-file_**
 
-**load-midi**
+Set the drum to use `directory/wave-file` as the sound for this drum's voice.
 
-**set-time**
+**delete-voice _voice-id_ _begin-measure_ _end-measure_**
 
-**set-parameter**
+Delete a voices notes from begin to end measures, inclusive.
 
+**copy-voice _source-voice_ _destination-voice_ _source_measure_ _destination_measure_ _number-of-measures_ _semitone-change_**
+
+Copy notes from one voice to another.  Copies `number-of-measures` starting from `source-measure` to `destination-measure`.  Offsets copies notes by `semitone-change`, which can be positive, negative, or zero.  Notes that exceed a voice's range are simply omitted.
+
+**add-measures _num-measures_**
+
+Adds the specified number of measures to the composition.  Does not change any existing notes or drums.
+
+
+## Change Beats-Per-Minute or Patch size
+
+**set-time `note-position`**
+
+Set the time for all voices and drums to `note-position`, an integer that specifies a particular time value counting minimum note values from 0 upward to the number of measures multiplied by the number of notes per measure.
+
+**set-parameter _parameter-name_ _parameter-value_**
+
+Set the specified parameter's value.
+
+Possible `parameter-name` values:
+* `PATCHSIZE`: Governs the visual size of each note, and, consequently, the size of the world.
+* `BPM`: Beats per minute determines the rate of playback
