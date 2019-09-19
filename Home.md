@@ -37,11 +37,15 @@ Configures the rhythm for one trace.  The _voiceID_ must be an integer from 0-15
 
 **set-drum _drum-voice_ _drum-name_**
 
-Set the specified drum to the drum-name, a string.  Possible values of `drum-name` are specified in the [NetLogo sound extension documentation](https://github.com/seanderson/sound/blob/master/README.md#drum-names)
+Set the specified drum ID to the drum-name, a string.  Possible values of `drum-name` are specified in the [NetLogo sound extension documentation](https://github.com/seanderson/sound/blob/master/README.md#drum-names)
+
 
 **delete-drum _drum-voice_ _begin-measure_ _end-measure_**
 
 Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusive.
+
+
+
 
 
 ### Playing and looping
@@ -63,8 +67,12 @@ Possible _scale-name_ valued:
 * "MINOR 7": semitones 0, 3, 7, and 10 
 * "WHOLE TONE": semitones 0, 2, 4, 6, 8, and 10
 
-Use this to change the 
-**set-voice-waveform**
+
+**set-voice-waveform** _voice-id_ _directory_ _wave-file_**
+
+Set the voice to use `directory/wave-file` as the sound every time a note for this voice is played.
+
+
 
 **set-voice-instrument _voice-id_ _instrument_**
 
