@@ -5,7 +5,7 @@ This documents the changes made to NetLogo's Sound Extension to support music co
 Command descriptions are organized around tasks you are likely to perform.  You must begin your NetLogo program with 
 ```NetLogo
 extensions [ sound ] 
-'''
+```
 in order to take advantage of these extensions.  Each of the following commands is called by preceding it by the extension name.  For example, call "init" by using "sound:init"
 
 ## Commands
