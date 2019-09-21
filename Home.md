@@ -10,7 +10,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 
 ## Contents
 
-* [Initialization, Saving, and Reloading](#initialization,-saving,-and-reloading)
+* [Initialization, Saving, and Reloading](#init)
 * [Adding and deleting notes and measures](#adding-and-deleting-notes-and-measures)
 * [Adding and deleting drum voices](#adding-and-deleting-drum-voices)
 * [Playing and looping](#playing-and-looping)
@@ -22,8 +22,9 @@ in order to take advantage of these extensions.  Each of the following commands 
 
 ## Commands
 
-### Initialization, Saving and Reloading <a init />
-
+<a name="init">
+### Initialization, Saving and Reloading 
+</a>
 
 **init _num-voices_**
 
@@ -134,10 +135,8 @@ Possible `parameter-name` values:
 * `BPM`: Beats per minute determines the rate of playback
 
 
-<a name="drumnames" /a> (#drumnames)
+
 ## Drum Names
-
-
 
 ```
 35. Acoustic Bass Drum             59. Ride Cymbal 2
@@ -165,9 +164,8 @@ Possible `parameter-name` values:
 57. Crash Cymbal 2                 81. Open Triangle
 58. Vibraslap
 ```
-<a name="instrumentnames" /a>
-## Instrument Names
 
+## Instrument Names
 
 ```
 *Piano*                              *Reed*
