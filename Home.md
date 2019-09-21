@@ -10,14 +10,13 @@ in order to take advantage of these extensions.  Each of the following commands 
 
 ## Linked Contents
 
-[Initialization, Saving, and Reloading](#init)
-[Adding and deleting notes and measures]
-[Adding and deleting drum voices]
-[Playing and looping]
-[Changing features of a voice]
-
-[Change Beats-Per-Minute or Patch size]
-[Drum Names](#drumnames)
+[Initialization, Saving, and Reloading](#initizlization,-saving,-and-reloading)
+[Adding and deleting notes and measures](#adding-and-deleting-notes-and-measures)
+[Adding and deleting drum voices](#adding-and-deleting-drum-voices)
+[Playing and looping](#playing-and-looping)
+[Changing features of a voice](#changing-features-of-a-voice)
+[Change Beats-Per-Minute or Patch size](changing-beats-per-minute-or-patch-size)
+[Drum Names](#drum-names)
 [Instrument Names](#instrument-names)
 
 
