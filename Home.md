@@ -135,7 +135,7 @@ Possible `parameter-name` values:
 * `BPM`: Beats per minute determines the rate of playback
 
 
-<a name="drumnames" /a>
+<a name="drumnames" /a> (#drumnames)
 ## Drum Names
 
 
