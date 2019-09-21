@@ -15,6 +15,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 * [Adding and deleting drum voices](#adding-and-deleting-drum-voices)
 * [Playing and looping](#playing-and-looping)
 * [Changing features of a voice](#changing-features)
+* [Copying Voices and Adding Measures](#adding-measures)
 * [Change Beats-Per-Minute or Patch size](#changing-bpm)
 * [Drum Names](#drum-names)
 * [Instrument Names](#instrument-names)
@@ -119,6 +120,10 @@ Set the drum to use `directory/wave-file` as the sound for this drum's voice.
 **delete-voice _voice-id_ _begin-measure_ _end-measure_**
 
 Delete a voices notes from begin to end measures, inclusive.
+
+
+<a name="add-measures"></a>
+### Copying Voices and Adding Measures
 
 **copy-voice _source-voice_ _source_measure_ _destination-voice_  _destination_measure_ _number-of-measures_ _semitone-change_**
 
