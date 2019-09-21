@@ -122,7 +122,7 @@ Set the drum to use `directory/wave-file` as the sound for this drum's voice.
 Delete a voices notes from begin to end measures, inclusive.
 
 
-<a name="add-measures"></a>
+<a name="adding-measures"></a>
 ### Copying Voices and Adding Measures
 
 **copy-voice _source-voice_ _source_measure_ _destination-voice_  _destination_measure_ _number-of-measures_ _semitone-change_**
