@@ -14,7 +14,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 * [Adding and deleting notes and measures](#adding-and-deleting-notes-and-measures)
 * [Adding and deleting drum voices](#adding-and-deleting-drum-voices)
 * [Playing and looping](#playing-and-looping)
-* [Changing features of a voice](#changing-features-of-a-voice)
+* [Changing features of a voice](#changing-features)
 * [Change Beats-Per-Minute or Patch size](changing-beats-per-minute-or-patch-size)
 * [Drum Names](#drum-names)
 * [Instrument Names](#instrument-names)
@@ -72,6 +72,7 @@ Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusi
 Advances all voices and drums by the smallest time increment, currently corresponding to one sixteenth note. 
  If a note occurs for any voice, it is played immediately.
 
+<a name="changing-features"></a>
 ### Changing features of a voice
 
 **set-scale _voiceID_ _tonic_ _scale-name_**
