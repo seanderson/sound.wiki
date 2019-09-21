@@ -6,7 +6,7 @@ Command descriptions are organized around tasks you are likely to perform.  You 
 ```NetLogo
 extensions [ sound ] 
 ```
-in order to take advantage of these extensions.  Each of the following commands is called by preceding it by the extension name.  For example, call "init" by using "sound:init"
+in order to take advantage of these extensions.  Each of the following commands is called by preceding it by the extension name.  For example, call `init` by using `sound:init`
 
 ## Contents
 
