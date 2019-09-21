@@ -37,6 +37,8 @@ To save a model, you should use `export-world`, which you can also call from the
 
 ### Adding and deleting notes and measures
 
+Any colored (non-black) patches in the world will be interpreted as some sort of sound.  Patch colors in NetLogo range from 0 to 140.  The ones digit of colors is interpreted as volume, ranging from 0 (no sound) to 9 (loudest).  The strength of this loudness is relative to a voice's default volume, set using `set-voice-loudness`.
+
 **paint-melody**
 
 Turns on the ability to add notes to one of the voices.  Each voice has its own hue.  `paint-melody` should be run in a forever loop.  You can add notes by clicking, or clicking and dragging on patches in the world.  If a particular note has already been assigned to a voice at a particular time, the note can be moved to a different pitch, but it cannot be deleted.  Use `unpaint-melody` to delete notes.
