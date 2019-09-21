@@ -11,7 +11,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 ## Contents
 
 * [Initialization, Saving, and Reloading](#init)
-* [Adding and deleting notes and measures](#adding-and-deleting-notes-and-measures)
+* [Adding and deleting voice notes](#adding-and-deleting-voice-notes)
 * [Adding and deleting drum voices](#adding-and-deleting-drum-voices)
 * [Playing and looping](#playing-and-looping)
 * [Changing features of a voice](#changing-features)
@@ -35,7 +35,7 @@ Initializes a music program to have four measures of  `num-voices` voices and a 
 
 To save a model, you should use `export-world`, which you can also call from the `File` pull-down menu.  To reload this same model, first run `import-world` and then you *must* also run `sound:reinit`.
 
-### Adding and deleting notes and measures
+### Adding and deleting voice notes
 
 Any colored (non-black) patches in the world will be interpreted as some sort of sound.  Patch colors in NetLogo range from 0 to 140.  The ones digit of colors is interpreted as volume, ranging from 0 (no sound) to 9 (loudest).  The strength of this loudness is relative to a voice's default volume, set using `set-voice-loudness`.
 
@@ -45,7 +45,7 @@ Turns on the ability to add notes to one of the voices.  Each voice has its own 
 
 **unpaint-melody**
 
-Turns on the ability to select notes for deletion.  Nodes are selected using clicks of the mouse.  You can simultaneously turn-on `paint-melody` and `unpaint-melody`, however the creation and deletion of notes is fast and can be hard to control.
+Turns on the ability to select notes for deletion.  Nodes are selected using clicks of the mouse.  You can simultaneously turn-on `paint-melody` and `unpaint-melody`, however the simultaneous creation and deletion of notes is fast and can be rather hard to control.
 
 ### Adding and deleting drum voices
 
@@ -56,15 +56,12 @@ Configures the rhythm for one trace.  The _voiceID_ must be an integer from 0-15
 
 **set-drum _drum-voice_ _drum-name_**
 
-Set the specified drum ID to the drum-name, a string.  Possible values of `drum-name` are specified in the [NetLogo sound extension documentation](https://github.com/seanderson/sound/blob/master/README.md#drum-names)
+Set the specified drum ID to the drum-name, a string.  Possible values of `drum-name` are specified in the [reproduced here](#drum-names)
 
 
 **delete-drum _drum-voice_ _begin-measure_ _end-measure_**
 
 Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusive.
-
-
-
 
 
 ### Playing and looping
@@ -88,7 +85,7 @@ Stop playback of a file.  This will not stop output of the `play` command.
 
 **set-scale _voiceID_ _tonic_ _scale-name_**
 Set the scale used for the specified voice.  The tonic specifies the lowest note of the voice, which is also assumed to be the tonic. Use midi numbers to specify the tonic (e.g., A-440Hz is midi note number 69).
-Possible _scale-name_ valued:
+Possible _scale-name_ values:
 * "PENTATONIC": semitones 0, 2, 5, 7, and 9
 * "PENTATONIC MINOR": semitones 0, 3, 5, 7 and 10
 * "BLUES": semitones 0, 3, 4, 5, 7, and 10
@@ -105,7 +102,7 @@ Set the voice to use `directory/wave-file` as the sound every time a note for th
 
 **set-voice-instrument _voice-id_ _instrument_**
 
-Set the voice to use a specific Midi instrument. Values of `instrument` are strings as specified in the [NetLogo sound documentation.](https://github.com/seanderson/sound/blob/master/README.md#instrument-names)
+Set the voice to use a specific Midi instrument. Values of `instrument` are strings as specified in the NetLogo sound documentation [reproduced here](#instrument-names)
 
 **set-voice-duration _voice-id_ _duration_**
 
