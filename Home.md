@@ -11,6 +11,14 @@ in order to take advantage of these extensions.  Each of the following commands 
 ## Linked Contents
 
 [Initialization, Saving, and Reloading](#init)
+[Adding and deleting notes and measures]
+[Adding and deleting drum voices]
+[Playing and looping]
+[Changing features of a voice]
+
+[Change Beats-Per-Minute or Patch size]
+[Drum Names](##drumnames)
+[Instrument Names]
 
 
 ## Commands
