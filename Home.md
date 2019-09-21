@@ -15,7 +15,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 * [Adding and deleting drum voices](#adding-and-deleting-drum-voices)
 * [Playing and looping](#playing-and-looping)
 * [Changing features of a voice](#changing-features)
-* [Change Beats-Per-Minute or Patch size](changing-beats-per-minute-or-patch-size)
+* [Change Beats-Per-Minute or Patch size](#changing-bpm)
 * [Drum Names](#drum-names)
 * [Instrument Names](#instrument-names)
 
@@ -120,7 +120,7 @@ Copy notes from one voice to another.  Copies `number-of-measures` starting from
 
 Adds the specified number of measures to the composition.  Does not change any existing notes or drums.
 
-
+<a name="changing-bpm"></a>
 ## Change Beats-Per-Minute or Patch size
 
 **set-time `note-position`**
