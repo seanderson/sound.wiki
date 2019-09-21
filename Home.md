@@ -17,13 +17,13 @@ in order to take advantage of these extensions.  Each of the following commands 
 [Changing features of a voice]
 
 [Change Beats-Per-Minute or Patch size]
-[Drum Names](##drumnames)
-[Instrument Names]
+[Drum Names](#drumnames)
+[Instrument Names](#instrumentnames)
 
 
 ## Commands
 
-### Initialization, Saving and Reloading
+### Initialization, Saving and Reloading <a init />
 
 
 **init _num-voices_**
@@ -135,7 +135,7 @@ Possible `parameter-name` values:
 * `BPM`: Beats per minute determines the rate of playback
 
 
-
+<a name="drumnames" /a>
 ## Drum Names
 
 
@@ -166,7 +166,7 @@ Possible `parameter-name` values:
 57. Crash Cymbal 2                 81. Open Triangle
 58. Vibraslap
 ```
-
+<a name="instrumentnames" /a>
 ## Instrument Names
 
 
