@@ -70,7 +70,16 @@ Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusi
 **play**
 
 Advances all voices and drums by the smallest time increment, currently corresponding to one sixteenth note. 
- If a note occurs for any voice, it is played immediately.
+ If a note occurs for any voice, it is played immediately.  This is the primary to play the written score.
+
+**loop-sound _file-name_**
+
+Play the named file, a WAV-format file, in a loop.  You can still play other drums and instruments while this plays.  Use `sound-stop` to halt the loop.
+
+**stop-sound**
+
+Stop playback of a file.  This will not stop output of the `play` command.
+
 
 <a name="changing-features"></a>
 ### Changing features of a voice
