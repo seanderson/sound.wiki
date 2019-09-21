@@ -8,16 +8,16 @@ extensions [ sound ]
 ```
 in order to take advantage of these extensions.  Each of the following commands is called by preceding it by the extension name.  For example, call "init" by using "sound:init"
 
-## Linked Contents
+## Contents
 
-[Initialization, Saving, and Reloading](#initizlization,-saving,-and-reloading)
-[Adding and deleting notes and measures](#adding-and-deleting-notes-and-measures)
-[Adding and deleting drum voices](#adding-and-deleting-drum-voices)
-[Playing and looping](#playing-and-looping)
-[Changing features of a voice](#changing-features-of-a-voice)
-[Change Beats-Per-Minute or Patch size](changing-beats-per-minute-or-patch-size)
-[Drum Names](#drum-names)
-[Instrument Names](#instrument-names)
+* [Initialization, Saving, and Reloading](#initialization,-saving,-and-reloading)
+* [Adding and deleting notes and measures](#adding-and-deleting-notes-and-measures)
+* [Adding and deleting drum voices](#adding-and-deleting-drum-voices)
+* [Playing and looping](#playing-and-looping)
+* [Changing features of a voice](#changing-features-of-a-voice)
+* [Change Beats-Per-Minute or Patch size](changing-beats-per-minute-or-patch-size)
+* [Drum Names](#drum-names)
+* [Instrument Names](#instrument-names)
 
 
 ## Commands
