@@ -22,9 +22,9 @@ in order to take advantage of these extensions.  Each of the following commands 
 
 ## Commands
 
-<a name="init">
+<a name="init"></a>
 ### Initialization, Saving and Reloading 
-</a>
+
 
 **init _num-voices_**
 
