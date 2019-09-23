@@ -19,6 +19,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 * [Change Beats-Per-Minute or Patch size](#changing-bpm)
 * [Drum Names](#drum-names)
 * [Instrument Names](#instrument-names)
+* [Things you can do]()
 
 
 
