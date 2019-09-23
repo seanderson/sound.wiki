@@ -92,6 +92,8 @@ Possible _scale-name_ values:
 * "MAJOR 7": semitones 0, 4, 7, and 11
 * "MINOR 7": semitones 0, 3, 7, and 10 
 * "WHOLE TONE": semitones 0, 2, 4, 6, 8, and 10
+* "MAJOR": semitones 0, 2, 4, 5, 7, 9, and 11
+* "MINOR": semitones 0, 2, 3, 5, 7, 8, 10
 
 
 **set-voice-waveform** _voice-id_ _directory_ _wave-file_**
