@@ -32,7 +32,7 @@ Go to *Project Rate* at the bottom of the Audacity main screen on the left.  Cho
 
 ### Step 5: Export the WAV
 
-Choose *File > Export as WAV.  In the window that opens you will see various choice in a pull-down menu just below the list of files.  Be sure to select *WAV (Microsoft) signed 16-bit PCM*.  You may want to save the output in a special folder, so be sure to pay attention to *Save in folder* and navigate to where you want the file saved.
+Choose *File > Export as WAV*.  In the window that opens you will see various choice in a pull-down menu just below the list of files.  Be sure to select *WAV (Microsoft) signed 16-bit PCM*.  You may want to save the output in a special folder, so be sure to pay attention to *Save in folder* and navigate to where you want the file saved.
 
 ### Step 6: Use in NetLogo
 
