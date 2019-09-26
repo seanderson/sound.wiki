@@ -22,6 +22,8 @@ The easiest way to do this is to hit Ctrl, then A (i.e., Ctrl-A).
 
 ### Step 3: Stereo to Mono
 
+[[images/audacity-main.png]]
+
 If your recording was in stereo, select the small triangle on the waveform panel and select *Split Stereo to Mono*.  If this results in two frames, remove one of them by selecting X in the upper left of the waveform panel to remove that track.
 
 ###  Step 4: Fix the output sample rate.
