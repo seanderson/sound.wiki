@@ -24,7 +24,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 
 
 <a name="init"></a>
-### Initialization, Saving and Reloading 
+## Initialization, Saving and Reloading 
 
 
 **init _num-voices_**
