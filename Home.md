@@ -6,7 +6,7 @@ Command descriptions are organized around tasks you are likely to perform.  You 
 ```NetLogo
 extensions [ sound ] 
 ```
-in order to take advantage of these extensions.  Each of the following commands is called by preceding it by the extension name.  For example, call `init` by using `sound:init`
+in order to take advantage of these extensions.  Each of the following commands is called by preceding it by the extension name.  For example, call `init` by using `sound:init`.
 
 ## Contents
 
@@ -29,20 +29,20 @@ in order to take advantage of these extensions.  Each of the following commands 
 
 **init _num-voices_**
 
-Initializes a music program to have four measures of  `num-voices` voices and a maximum of 16 rhythm tracks.
+Initializes a music program to have four measures of `num-voices` voices and a maximum of 16 rhythm tracks. `num-voices` must be an integer in the range 0 to 10.  If 0, you will only have access to drum voices.
 
 
 **reinit**
 
-To save a model, you should use `export-world`, which you can also call from the `File` pull-down menu.  To reload this same model, first run `import-world` and then you *must* also run `sound:reinit`.
+To save a model, you should use `export-world`, which you can also call from the `File` pull-down menu.  To reload this same model, first run `import-world` and then you **must** also run `sound:reinit`.
 
 ## Adding and deleting voice notes
 
-Any colored (non-black) patches in the world will be interpreted as some sort of sound.  Patch colors in NetLogo range from 0 to 140.  The ones digit of colors is interpreted as volume, ranging from 0 (no sound) to 9 (loudest).  The strength of this loudness is relative to a voice's default volume, set using `set-voice-loudness`.
+Any colored (non-black) patches in the world will be interpreted as some sort of sound.  Patch colors in NetLogo range from 0 to 140.  The ones digit of colors is interpreted as volume, ranging from 0 (no sound) to 9 (loudest).  The actual volume you hear is relative to a voice's default volume, set using `set-voice-loudness`.
 
 **paint-melody**
 
-Turns on the ability to add notes to one of the voices.  Each voice has its own hue.  `paint-melody` should be run in a forever loop.  You can add notes by clicking, or clicking and dragging on patches in the world.  If a particular note has already been assigned to a voice at a particular time, the note can be moved to a different pitch, but it cannot be deleted.  Use `unpaint-melody` to delete notes.
+Turns on the ability to add notes to one of the voices (only non-drum voices).  Each voice has its own hue.  `paint-melody` should be run in a forever loop if you want to build up a complex melody.  You can add notes by clicking, or clicking and dragging on patches in the world.  If a particular note has already been assigned to a voice at a particular time, the note can be moved to a different pitch, but it cannot be deleted.  Use `unpaint-melody` to delete notes.
 
 **unpaint-melody**
 
@@ -50,14 +50,14 @@ Turns on the ability to select notes for deletion.  Nodes are selected using cli
 
 ## Adding and deleting drum voices
 
-**rhythm _voiceID_ _rhythm-string_**
+**rhythm _voiceID_ _rhythm-string_  _start-measure_ _num-measures_**
 
-Configures the rhythm for one trace.  The _voiceID_ must be an integer from 0-15.  The _rhythm-string_ is a string of 16 characters that determines the sound at each of 16 possible subdivisions of a measure.  The dash symbol represents no sound.  The numbers, from 0-9, yield a sound at different intensity.  For example, 
-`sound:rhythm "9-------4-------"` would yield a loud sound on the first beat and a sound about half as loud on the third beat.  You must specify a string of exactly 16 characters.
+Configures the rhythm for one track starting at _start-measure_ and repeated for _num-measures_.  The _voiceID_ must be an integer from 0-15.  The _rhythm-string_ is a string of 16 characters that determines the sound at each of 16 possible subdivisions of a measure.  The dash symbol represents no sound.  The numbers, from 0-9, yield a sound at different intensity.  For example, 
+`sound:rhythm "9-------4-------" 3 2` would yield a loud sound on the first beat and a sound about half as loud on the third beat.  This rhythmic pattern would start on measure 3 and continue for two consecutive measures.  You must specify a string of exactly 16 characters.
 
 **set-drum _drum-voice_ _drum-name_**
 
-Set the specified drum ID to the drum-name, a string.  Possible values of `drum-name` are specified in the [reproduced here](#drum-names)
+Set the specified drum ID to the `drum-name`, a string.  Possible values of `drum-name` are specified in the NetLogo Sound manual [reproduced here](#drum-names)
 
 
 **delete-drum _drum-voice_ _begin-measure_ _end-measure_**
@@ -70,7 +70,21 @@ Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusi
 **play**
 
 Advances all voices and drums by the smallest time increment, currently corresponding to one sixteenth note. 
- If a note occurs for any voice, it is played immediately.  This is the primary to play the written score and rhythm voices.
+ If a note occurs for any voice, it is played immediately.  This is the primary way to play the written score and rhythm voices.  Typically this is executed within a `go` procedure (executed forever) that synchronizes the beats per minute with the real time using the `every` command as shown here.
+
+```netlogo
+to go
+  ;; there are 4 patches per "beat" (and four beats to a measure)
+  ;; and sixty seconds in a minute, hence the 15 here
+  ;; (because 60 divided by 4 is 15)
+  sound:set-parameter "BPM" bpm
+  every 15.0 / bpm [
+    sound:play
+  ]
+end
+```
+
+
 
 **loop-sound _file-name_**
 
@@ -91,6 +105,7 @@ Stop playback of a file.  This will not stop output of the `play` command.
 
 **set-scale _voiceID_ _tonic_ _scale-name_**
 Set the scale used for the specified voice.  The tonic specifies the lowest note of the voice, which is also assumed to be the tonic. Use midi numbers to specify the tonic (e.g., A-440Hz is midi note number 69).
+
 Possible _scale-name_ values:
 * "PENTATONIC": semitones 0, 2, 5, 7, and 9
 * "PENTATONIC MINOR": semitones 0, 3, 5, 7 and 10
@@ -131,6 +146,8 @@ Delete a voices notes from begin to end measures, inclusive.
 
 <a name="adding-measures"></a>
 ## Copying Voices and Adding Measures
+
+Copying measures within a voice is used to create repetition.  You can copy across voices and add offsets to create harmonies.
 
 **copy-voice _source-voice_ _source_measure_ _destination-voice_  _destination_measure_ _number-of-measures_ _semitone-change_**
 
