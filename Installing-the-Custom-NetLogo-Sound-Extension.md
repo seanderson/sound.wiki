@@ -1,13 +1,13 @@
-# Installing custom NetLogo Sound
+# Installing custom NetLogo Sound Extension
 
 This sound extension directly replaces the sound extension bundled with NetLogo.  You will access its functionality, and that of the original sound extension, by adding this first line to your NetLogo code:
 
 ```netlogo
 extensions [ sound ]
 ```
+## Installing Sound Extension
 
-** These directions assume you have installed NetLogo 6.1.0 on your
-Desktop. **
+**These directions assume you have installed NetLogo 6.1.0 on your Desktop.**
 
 1. Download [sound.jar](http://cognlp.org/tmp/sound.jar) 
 
@@ -16,7 +16,7 @@ Desktop. **
 ### Mac OS X
 
 ```console
-cp sound.jar ~/Desktop/NetLogo\ 6.1.0/extensions/.bundled/sound/sound.jar
+cp sound.jar /Users/YOURID/Desktop/NetLogo\ 6.1.0/extensions/.bundled/sound/sound.jar
 ```
 
 ### Windows 10
@@ -29,19 +29,19 @@ Once you locate your NetLogo install folder, copy sound.jar into its extensions 
 Once you locate your NetLogo install folder, copy sound.jar into its extensions subfolder.  For example, if the install folder is called `NetLogo_6.1.0`, copy `sound.jar` to 
 `NetLogo_6.1.0/app/extensions/.bundled/sound/sound.jar`
 
-### Testing your installation
+## Testing your installation
 
  Within NetLogo you can test the installation by downloading [testmusic.nlogo](http://cognlp.org/tmp/testmusic.nlogo) and opening it.  Hit the _init_ button to create a basic rhythm and `play` to hear it.  Note that most functionality requires you to develop your own program.
 
 NOTE: Documentation on the program is found at [https://github.com/seanderson/sound/wiki](https://github.com/seanderson/sound/wiki)
 
-### Improving Midi sounds
+## Improving Midi sounds
 
 Your midi sounds may not be so great.  Get a file of better sounds at [http://cognlp.org/tmp/soundbank-emg.sf2](http://cognlp.org/tmp/soundbank-emg.sf2), about 140MB.
 
-## MAC OS X
+### MAC OS X
 
-Simply copy `soundbank-emg.sf2` to /Users/YOURID/.gervill/soundbank-emg.sf2.  If the `.gervill` folder doesn't exist, just make it then copy the soundbank file there.
+Copy `soundbank-emg.sf2` to /Users/YOURID/.gervill/soundbank-emg.sf2.  If the `.gervill` folder doesn't exist, then make it then copy the soundbank file there.
 
 You will probably want this command typed from a terminal, assuming the new sounds file is in your Downloads directory
 
@@ -50,4 +50,13 @@ mkdir /Users/YOURID/.gervill
 /bin/cp -f /Users/YOURID/Downloads/soundbank-emg.sf2  /Users/YOURID/.gervill/soundbank-emg.sf2
 ```
 
-When you run NetLogo next time, this set of sounds should be used for midi.
+### Windows 10
+
+The standard Midi sounds seem to be just fine.
+
+### Linux
+
+Copy `soundbank-emg.sf2` to `~/.gervill/`, creating the directory if necessary.
+
+You must stop and re-run NetLogo before the new sounds will be used.
+
