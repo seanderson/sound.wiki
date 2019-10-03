@@ -10,13 +10,28 @@ extensions [ sound ]
 **These directions assume you have installed NetLogo 6.1.0 on your Desktop.**
 
 1. Download [sound.jar](http://cognlp.org/tmp/sound.jar) 
+Be sure to put `sound.jar` on your Desktop.
 
 2. Copy sound.jar, replacing it in your NetLogo installation where extensions are kept.
 
 ### Mac OS X
 
+If you know how to show hidden files, you can simply drag and drop using the Finder.  If not, I recommend you use the Terminal application.
+
+Open a terminal using Finder > Applications > Utilities.
+
+Now figure out your user name , which I will call USERID:
+
 ```console
-cp sound.jar /Users/YOURID/Desktop/NetLogo\ 6.1.0/extensions/.bundled/sound/sound.jar
+command-prompt$: whoami
+USERID
+```
+
+Now, replacing USERID with what you just found type this:
+
+
+```console
+cp /Users/USERID/Desktop/sound.jar /Users/USERID/Desktop/NetLogo\ 6.1.0/extensions/.bundled/sound/sound.jar
 ```
 
 ### Windows 10
@@ -37,17 +52,19 @@ NOTE: Documentation on the program is found at [https://github.com/seanderson/so
 
 ## Improving Midi sounds
 
-Your midi sounds may not be so great.  Get a file of better sounds at [http://cognlp.org/tmp/soundbank-emg.sf2](http://cognlp.org/tmp/soundbank-emg.sf2), about 140MB.
+Your midi sounds may not be so great.  Get a file of better sounds at [http://cognlp.org/tmp/soundbank-emg.sf2](http://cognlp.org/tmp/soundbank-emg.sf2), about 140MB. and copy it to your Desktop.
 
 ### MAC OS X
+
+First, see the directions above to find your user name (hereafter USERID).
 
 Copy `soundbank-emg.sf2` to /Users/YOURID/.gervill/soundbank-emg.sf2.  If the `.gervill` folder doesn't exist, then make it then copy the soundbank file there.
 
 You will probably want this command typed from a terminal, assuming the new sounds file is in your Downloads directory
 
 ```console
-mkdir /Users/YOURID/.gervill
-/bin/cp -f /Users/YOURID/Downloads/soundbank-emg.sf2  /Users/YOURID/.gervill/soundbank-emg.sf2
+mkdir /Users/USERID/.gervill
+/bin/cp -f /Users/USERID/Downloads/soundbank-emg.sf2  /Users/USERID/.gervill/soundbank-emg.sf2
 ```
 
 ### Windows 10
