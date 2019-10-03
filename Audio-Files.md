@@ -8,7 +8,7 @@ Any audio files that you record and use as voice notes or drum notes __must__ be
 
 It's probably best if all audio files you use in NetLogo are in this format, though when using `sound:loop-play` and `sound:play-sound` you can probably use other formats and sample rates.
 
-# Use (Audacity)[https://www.audacityteam.org/download/] to convert to the correct file format.
+# Use [Audacity](https://www.audacityteam.org/download) to convert to the correct file format.
 
 To convert your file to the correct format, I recommend that you use Audacity, which is available on all RKC 100 computers.  In addition, you can download it, free of charge, for your own computer.
 
