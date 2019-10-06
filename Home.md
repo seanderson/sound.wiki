@@ -29,12 +29,12 @@ in order to take advantage of these extensions.  Each of the following commands 
 
 **init _num-voices_**
 
-Initializes a music program to have four measures of `num-voices` voices and a maximum of 16 rhythm tracks. `num-voices` must be an integer in the range 0 to 10.  If 0, you will only have access to drum voices.
+Initializes a music program to have four measures of `num-voices` voices and a maximum of 16 rhythm tracks. `num-voices` must be an integer in the range 0 to 10.  If 0, you will only have access to drum voices.  You should specify the number of voices you expect you will want when the composition is complete.  **You cannot add voices to an existing composition.**
 
 
-**reinit**
+**import _file-name_**
 
-To save a model, you should use `export-world`, which you can also call from the `File` pull-down menu.  To reload this same model, first run `import-world` and then you **must** also run `sound:reinit`.
+To save a model, you should use `export-world` using `File` pull-down menu.  To reload this same model, first run `import _file-name_`.  You probably want to first `init _num-voices_`.  If you import into an existing composition, you may get unusual results, although they will probably play something.
 
 ## Adding and deleting voice notes
 
@@ -62,7 +62,7 @@ Set the specified drum ID to the `drum-name`, a string.  Possible values of `dru
 
 **delete-drum _drum-voice_ _begin-measure_ _end-measure_**
 
-Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusive.
+Deletes all notes for a drum voice for `begin-measure` to `end-measure`, inclusive.  It's often a good idea to set this up to be called from a button that deletes an entire voice, allowing you to try new ideas easily.
 
 
 ## Playing and looping
@@ -129,13 +129,29 @@ Set the voice to use a specific Midi instrument. Values of `instrument` are stri
 
 **set-voice-duration _voice-id_ _duration_**
 
-Set the duration of a voice in units of the smallest note type, a sixteenth note.
+Set the duration of a voice in units of the smallest note type, a sixteenth note.  Voice notes have a single, fixed duration, though you could change them at any time.
 
 **set-voice-loudness _voice-id_ _loudness_**
 
 Set loudness of voice.  The `loudness` can be any value 0 to 127 inclusive.
 
 **set-drum-waveform _voice-id_ _directory_ _wave-file_**
+
+You can also customize each note of a drum or voice by changing its brightness.  Brighter notes are louder.
+Here is a bit of code that increases loudness when it is run with the mouse hovering over a patch.  If you run this from a button, perhaps with a keystroke shortcut, it's easy to modify the loudness of any single note.
+
+```netlogo
+to louder
+    ask patch mouse-xcor mouse-ycor [
+      if (pcolor != black) [
+        set pcolor pcolor + 0.1
+      ]
+  ]
+
+end
+```
+
+
 
 Set the drum to use `directory/wave-file` as the sound for this drum's voice.
 
@@ -147,15 +163,15 @@ Delete a voices notes from begin to end measures, inclusive.
 <a name="adding-measures"></a>
 ## Copying Voices and Adding Measures
 
-Copying measures within a voice is used to create repetition.  You can copy across voices and add offsets to create harmonies.
+Copying measures within a voice is used to create repetition, an productive concept in music.  You can copy across voices and add offsets to create harmonies.
 
-**copy-voice _source-voice_ _source_measure_ _destination-voice_  _destination_measure_ _number-of-measures_ _semitone-change_**
+**copy-voice _source-voice_ _source_measure_ _destination-voice_  _destination_measure_ _number-of-measures_ _change-amount_**
 
-Copy notes from one voice to another.  Copies `number-of-measures` starting from `source-measure` to `destination-measure`.  Offsets copies notes by `semitone-change`, which can be positive, negative, or zero.  Notes that exceed a voice's range are simply omitted.
+Copy notes from one voice to another.  Copies `number-of-measures` starting from `source-measure` to `destination-measure`.  Offsets copies notes by `change-amount`, which can be positive, negative, or zero.  Notes that exceed a voice's range are simply omitted.  Changes are made in the scale of the target voice.
 
 **add-measures _num-measures_**
 
-Adds the specified number of measures to the composition.  Does not change any existing notes or drums.
+Adds the specified number of measures to the composition.  Does not change any existing notes or drums.  You can, therefore, add measures to extend a composition with new material and/or sections.
 
 <a name="changing-bpm"></a>
 ## Change Beats-Per-Minute or Patch size
