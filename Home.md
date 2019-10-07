@@ -19,6 +19,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 * [Change Beats-Per-Minute or Patch size](#changing-bpm)
 * [Drum Names](#drum-names)
 * [Instrument Names](#instrument-names)
+* [Default Instruments](default-instruments-in-sound-extension)
 * [Things you can do](https://github.com/seanderson/sound/wiki/Things-you-can-do)
 
 
@@ -303,4 +304,35 @@ Possible `parameter-name` values:
 64. Synth Brass 2                  128. Gunshot
 ```
 
+## Default Instruments in Sound Extension
+
+**ID          Drum-Name**
+0            "ACOUSTIC BASS DRUM"
+1            "ACOUSTIC SNARE"
+2            "ELECTRIC SNARE"
+3            "LOW TOM"
+4            "LOW MID TOM"
+5            "HI TOM"
+6            "LOW BONGO"
+7            "HI BONGO"
+8            "LOW WOOD BLOCK"
+9            "HI WOOD BLOCK"
+10            "HAND CLAP"
+11           "CABASA"
+12            "OPEN HI HAT"
+13            "CLOSED HI HAT"
+14            "RIDE CYMBAL 1"
+15            "SHORT WHISTLE"
+  
+**ID    Instrument-Name *
+0            "CELLO"
+1            "ACOUSTIC GRAND PIANO"
+2            "CLARINET"
+3            "FLUTE"
+4            "PICCOLO"
+5            "ACOUSTIC GRAND PIANO"
+6            "ACOUSTIC GRAND PIANO"
+7            "ACOUSTIC GRAND PIANO"
+8            "ACOUSTIC GRAND PIANO"
+9            "ACOUSTIC GRAND PIANO"
 
