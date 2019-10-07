@@ -306,33 +306,35 @@ Possible `parameter-name` values:
 
 ## Default Instruments in Sound Extension
 
-**ID          Drum-Name**
-0            "ACOUSTIC BASS DRUM"
-1            "ACOUSTIC SNARE"
-2            "ELECTRIC SNARE"
-3            "LOW TOM"
-4            "LOW MID TOM"
-5            "HI TOM"
-6            "LOW BONGO"
-7            "HI BONGO"
-8            "LOW WOOD BLOCK"
-9            "HI WOOD BLOCK"
-10            "HAND CLAP"
-11           "CABASA"
-12            "OPEN HI HAT"
-13            "CLOSED HI HAT"
-14            "RIDE CYMBAL 1"
-15            "SHORT WHISTLE"
-  
-**ID    Instrument-Name **
-0            "CELLO"
-1            "ACOUSTIC GRAND PIANO"
-2            "CLARINET"
-3            "FLUTE"
-4            "PICCOLO"
-5            "ACOUSTIC GRAND PIANO"
-6            "ACOUSTIC GRAND PIANO"
-7            "ACOUSTIC GRAND PIANO"
-8            "ACOUSTIC GRAND PIANO"
-9            "ACOUSTIC GRAND PIANO"
-
+```
+ID          Drum-Name
+0            ACOUSTIC BASS DRUM
+1            ACOUSTIC SNARE
+2            ELECTRIC SNARE
+3            LOW TOM
+4            LOW MID TOM
+5            HI TOM
+6            LOW BONGO
+7            HI BONGO
+8            LOW WOOD BLOCK
+9            HI WOOD BLOCK
+10           HAND CLAP
+11           CABASA
+12           OPEN HI HAT
+13           CLOSED HI HAT
+14           RIDE CYMBAL 1
+15           SHORT WHISTLE
+```
+```
+ID    Instrument-Name
+0            CELLO
+1            ACOUSTIC GRAND PIANO
+2            CLARINET
+3            FLUTE
+4            PICCOLO
+5            ACOUSTIC GRAND PIANO
+6            ACOUSTIC GRAND PIANO
+7            ACOUSTIC GRAND PIANO
+8            ACOUSTIC GRAND PIANO
+9            ACOUSTIC GRAND PIANO
+```
