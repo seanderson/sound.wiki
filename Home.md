@@ -19,7 +19,7 @@ in order to take advantage of these extensions.  Each of the following commands 
 * [Change Beats-Per-Minute or Patch size](#changing-bpm)
 * [Drum Names](#drum-names)
 * [Instrument Names](#instrument-names)
-* [Default Instruments](default-instruments-in-sound-extension)
+* [Default Instruments](#default-instruments-in-sound-extension)
 * [Things you can do](https://github.com/seanderson/sound/wiki/Things-you-can-do)
 
 
@@ -324,7 +324,7 @@ Possible `parameter-name` values:
 14            "RIDE CYMBAL 1"
 15            "SHORT WHISTLE"
   
-**ID    Instrument-Name *
+**ID    Instrument-Name **
 0            "CELLO"
 1            "ACOUSTIC GRAND PIANO"
 2            "CLARINET"
