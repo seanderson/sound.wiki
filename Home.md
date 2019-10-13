@@ -134,7 +134,7 @@ Set the duration of a voice in units of the smallest note type, a sixteenth note
 
 **set-voice-loudness _voice-id_ _loudness_**
 
-Set loudness of voice.  The `loudness` can be any value 0 to 127 inclusive.
+Set loudness of a midi voice.  The `loudness` can be any value 0 to 127 inclusive.  This does nothing when applied to waveform sounds.
 
 **set-drum-waveform _voice-id_ _directory_ _wave-file_**
 
