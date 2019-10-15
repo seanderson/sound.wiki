@@ -53,7 +53,7 @@ First, see the directions above to find your user name (hereafter USERID).
 
 Copy `soundbank-emg.sf2` to /Users/YOURID/.gervill/soundbank-emg.sf2.  If the `.gervill` folder doesn't exist, then make it then copy the soundbank file there.
 
-You will probably want this command typed from a terminal, assuming the new sounds file is in your Downloads directory
+Here is how to do it all from a terminal.
 
 ```console
 cd
