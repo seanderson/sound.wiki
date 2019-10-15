@@ -56,8 +56,10 @@ Copy `soundbank-emg.sf2` to /Users/YOURID/.gervill/soundbank-emg.sf2.  If the `.
 You will probably want this command typed from a terminal, assuming the new sounds file is in your Downloads directory
 
 ```console
-mkdir /Users/USERID/.gervill
-/bin/cp -f /Users/USERID/Downloads/soundbank-emg.sf2  /Users/USERID/.gervill/soundbank-emg.sf2
+cd
+mkdir .gervill
+curl -O http://cognlp.org/tmp/soundbank-emg.sf2
+mv  soundbank-emg.sf2  .gervill/soundbank-emg.sf2
 ```
 
 ### Windows 10
