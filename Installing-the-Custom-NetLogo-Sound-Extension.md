@@ -7,7 +7,7 @@ extensions [ sound ]
 ```
 ## Installing Sound Extension
 
-**These directions assume you have installed NetLogo 6.1.0 on your Desktop.**
+**These directions assume you have installed NetLogo 6.1.0 on your Desktop.**  Be sure you got the 6.1.0 version, NOT 6.1.1.  Also, the entire "NetLogo 6.1.0" folder must be dragged onto your Desktop, not just the one application.
 
 1. Download [sound.jar](http://cognlp.org/tmp/sound.jar) 
 Be sure to put `sound.jar` on your Desktop.
@@ -18,20 +18,13 @@ Be sure to put `sound.jar` on your Desktop.
 
 If you know how to show hidden files, you can simply drag and drop using the Finder.  If not, I recommend you use the Terminal application.
 
-Open a terminal using Finder > Applications > Utilities.
-
-Now figure out your user name , which I will call USERID:
-
-```console
-command-prompt$: whoami
-USERID
-```
-
-Now, replacing USERID with what you just found type this:
+Open a terminal using Finder > Applications > Utilities. Type the following.
 
 
 ```console
-cp /Users/USERID/Desktop/sound.jar /Users/USERID/Desktop/NetLogo\ 6.1.0/extensions/.bundled/sound/sound.jar
+cd
+curl -O http://cognlp.org/tmp/sound.jar
+cp sound.jar Desktop/NetLogo\ 6.1.0/extensions/.bundled/sound/sound.jar
 ```
 
 ### Windows 10
